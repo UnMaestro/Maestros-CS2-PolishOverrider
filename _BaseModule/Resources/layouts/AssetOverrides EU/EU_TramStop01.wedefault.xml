@@ -80,6 +80,8 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000201</updateGroup>
+        <updateGroup>0x00001501</updateGroup>
       </children>
       <children>
         <self itemName="Stop Sign">
@@ -109,6 +111,7 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
       <children>
         <self itemName="Tramlines">
@@ -127,6 +130,7 @@
         </self>
       </children>
       <variable key="lineType" value="Tram" />
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Back">
@@ -181,6 +185,8 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000201</updateGroup>
+        <updateGroup>0x00001501</updateGroup>
       </children>
       <children>
         <self itemName="Stop Sign">
@@ -210,6 +216,7 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
       <children>
         <self itemName="Tramlines">
@@ -228,7 +235,9 @@
         </self>
       </children>
       <variable key="lineType" value="Tram" />
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <hideMesh>0</hideMesh>
 </WELayout>

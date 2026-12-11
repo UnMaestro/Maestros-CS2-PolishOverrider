@@ -1,3 +1,3 @@
-## Version 1.1.1
-### Added
-- Polish Roadmarkings from kstsk
+# Version 1.2.0
+## Changed
+- Layouts got updated to fit with the new Layout System
